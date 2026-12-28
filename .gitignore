@@ -1,0 +1,12 @@
+# Máy tính và trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+*.log
+*.zip
+*.docx
+.env
+.env.*
